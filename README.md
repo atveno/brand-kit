@@ -4,13 +4,14 @@ The official logos, colors and images of [Atveno](https://atveno.ai), and the ru
 
 **[Download everything as a ZIP](https://github.com/atveno/brand-kit/archive/refs/heads/main.zip)**
 
-<p align="center"><img src="images/overview.png" alt="The Atveno logo in its horizontal and vertical forms, the icon and the wordmark, each in black, green and white, then two avatars and the round ATV coin icon" width="100%"></p>
+<p align="center"><img src="images/overview.png" alt="The Atveno logo in two colors for light and for dark backgrounds, then the horizontal logo, the vertical logo, the icon and the wordmark, each in black, green and white, then two avatars and the round ATV coin icon" width="100%"></p>
 
 ## Which file to use
 
 | You need | Use | Files |
 | --- | --- | --- |
-| The full logo, for most purposes | Horizontal logo | `atveno-logo-horizontal-*` |
+| The full logo, for most purposes | Main logo, in two colors | `atveno-logo-horizontal-color-*` |
+| The full logo in one color | Horizontal logo | `atveno-logo-horizontal-black`, `-green`, `-white` |
 | The full logo in a narrow or square space | Vertical logo | `atveno-logo-vertical-*` |
 | Something small, or next to the name Atveno | Icon | `atveno-icon-*` |
 | The name only | Wordmark | `atveno-wordmark-*` |
@@ -31,12 +32,25 @@ All of them have a transparent background, except the avatars.
 | Color | Hex | RGB |
 | --- | --- | --- |
 | Atveno green | `#BBF702` | 187, 247, 2 |
+| Ink | `#151A10` | 21, 26, 16 |
 | Black | `#000000` | 0, 0, 0 |
 | White | `#FFFFFF` | 255, 255, 255 |
 
-- On a light background, use the black logo.
-- On a dark background, use the green or the white logo. Green letters are hard to read on white.
-- On a photo, use black or white, whichever stands out.
+- On a light background, use the main logo `color-on-light`: green icon, ink letters.
+- On a dark background, use the main logo `color-on-dark`: green icon, white letters.
+- Where only one color works, such as on a photo or in print, use black on light, and white or green on dark. Green letters are hard to read on white.
+
+## Typeface
+
+Headlines on our website are in [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), a free font under the SIL Open Font License. The letters in the logo are drawn, not typed. Always use the logo files, and do not write the logo in this or another font.
+
+## About Atveno
+
+You may copy this text:
+
+> Atveno is an independent Layer 1 blockchain. Its mining algorithm, TensynHash, uses AI-inspired calculations and a simulated five-qubit circuit. Full nodes can repeat those calculations to verify the work. Developers can deploy Solidity smart contracts on Atveno's EVM-compatible Testnet.
+
+More: [What is Atveno](https://atveno.ai/what) and the [documentation](https://docs.atveno.ai/en/intro).
 
 ## Using the logo
 
