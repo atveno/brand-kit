@@ -54,7 +54,7 @@ More: [What is Atveno](https://atveno.ai/what) and the [documentation](https://d
 
 ## Using the logo
 
-The Atveno name and logo belong to the Atveno team or its licensors. The [terms of the website](https://atveno.ai/terms) ask for written permission to use them. **This page is that permission for the uses in the first list.**
+The Atveno name and logo belong to the Atveno team or its licensors. **You have our permission for the uses in the first list below.**
 
 **You do not need to ask for**
 
