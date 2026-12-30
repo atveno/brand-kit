@@ -18,6 +18,7 @@ The official logos, colors and images of [Atveno](https://atveno.ai), and the ru
 | A square picture that links to Atveno | Avatar | `atveno-avatar-*` |
 | The icon of the ATV coin | [Coin icon](token) | `atv.svg`, `atv-*.png` |
 | A wide picture for an article or an event page | [Banner](banner) | `atveno-banner-*` |
+| A picture with our slogan, for a post or a link preview | [Share image](banner) | `atveno-share.png` |
 
 Every logo comes in three forms:
 
